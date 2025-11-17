@@ -22,4 +22,4 @@
 #        "ASPNETCORE_MAILER_PASSWORD": Mật khẩu ứng dụng của Email gửi
 #        "ASPNETCORE_MAILER_EMAIL": Tài khoản Properties
 #        "ASPNETCORE_CONNECTION_STR": chuỗi kết nối PostgreSql
-/*-------------------------------------------------------------*/
+/*-------------------------------------------------------------*/ 
